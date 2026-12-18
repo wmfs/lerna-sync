@@ -1,3 +1,17 @@
+## [1.45.0](https://github.com/wmfs/lerna-sync/compare/v1.44.0...v1.45.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#237](https://github.com/wmfs/lerna-sync/issues/237)) ([c176273](https://github.com/wmfs/lerna-sync/commit/c17627370e8ef7217381fe9cb37abf7303a23122))
+* **deps-dev:** update dependency semantic-release to v26 ([#238](https://github.com/wmfs/lerna-sync/issues/238)) ([ec148bc](https://github.com/wmfs/lerna-sync/commit/ec148bc8f7a34b6e3dd39c9479da4106aa801375))
+* **deps-dev:** update devdependencies (non-major) ([#240](https://github.com/wmfs/lerna-sync/issues/240)) ([6cf0013](https://github.com/wmfs/lerna-sync/commit/6cf001336ac6eb54e327d498170c54bec12517a7))
+* **deps:** update dependency glob to v14.0.9 ([#236](https://github.com/wmfs/lerna-sync/issues/236)) ([dd1c4d3](https://github.com/wmfs/lerna-sync/commit/dd1c4d38fc524afa4bacb56aac2822c973dbf5ea))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([9e602b2](https://github.com/wmfs/lerna-sync/commit/9e602b2054fe9f440291c1d1da14ddf48b2bebe8))
+* use wmfs/tymly-ci@1 [sc-34622] ([#235](https://github.com/wmfs/lerna-sync/issues/235)) ([67fb42c](https://github.com/wmfs/lerna-sync/commit/67fb42c4aa23664febf23f47db75dfab898ccfdf))
+
 ## [1.44.0](https://github.com/wmfs/lerna-sync/compare/v1.43.0...v1.44.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
